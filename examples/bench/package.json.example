@@ -1,0 +1,25 @@
+{
+  "name": "dsh-profile-bench",
+  "private": true,
+  "dependencies": {
+    "@anweat/dsh-browser": "0.3.2",
+    "@local/ctf-kit": "file:<path-to-vendor>/dsh-plugin-ctf-kit-main",
+    "dsh-free-search": "1.3.3",
+    "dsh-web-search-pro": "0.3.2",
+    "dsh-zhihu-reader": "file:<path-to-vendor>/dsh-zhihu-reader-main",
+    "playwright-core": "1.49.0"
+  },
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "@deepseek-ai/dsh-base",
+        "@deepseek-ai/dsh-headless",
+        "dsh-free-search",
+        "dsh-zhihu-reader",
+        "@local/ctf-kit",
+        "@anweat/dsh-browser",
+        "dsh-web-search-pro"
+      ]
+    }
+  }
+}
